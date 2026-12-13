@@ -1,0 +1,343 @@
+{
+ "week": "2026-W51",
+ "published_at": "2026-12-14",
+ "headline_ko": "AI 에이전트의 허점과 해양·전력 인프라 전환",
+ "summary_ko": "이번 주 기사에서는 게임에 주의를 빼앗기는 AI 에이전트 실험과 에이전트용 웹 검색 인터페이스가 소개됐다. 원전 사업의 위험 분담과 전력망 이용 데이터 공개가 논의됐고, 해운에서는 두 풍력 추진 기술을 결합한 선박 인도와 바이오 LNG 공급망 연구가 전해졌다. 제품 분야에서는 AI의 신기함과 실제 사용 가치를 구분하는 관점이 제시됐다.",
+ "items": [
+  {
+   "id": "weekly-2026W51-01",
+   "term": "AI agent distraction",
+   "type": "trend",
+   "category": "ai",
+   "subcategory": "Agent Security",
+   "pos": "noun",
+   "ipa": "/ˌeɪ ˈaɪ ˈeɪdʒənt dɪˈstrækʃən/",
+   "full_form": "",
+   "meaning_ko": "AI 에이전트의 주의 분산",
+   "definition_en": "The diversion of an AI agent from its assigned objective by competing stimuli or activities.",
+   "explanation_ko": "AI 에이전트가 환경 속의 다른 자극이나 활동에 끌려 원래 목표에서 벗어나는 현상이다. 공격 에이전트의 진행을 방해하는 실험이 소개되면서 방어 기법과 에이전트 신뢰성 평가 양쪽에서 의미가 있다. 실제 업무에서는 목표 유지 여부와 불필요한 도구 사용을 함께 점검해야 한다.",
+   "example_en": "Before we deploy the security agent, we should test whether AI agent distraction can prevent it from completing critical checks.",
+   "example_ko": "보안 에이전트를 배포하기 전에 주의 분산 때문에 핵심 점검을 완료하지 못하는지 시험해야 합니다.",
+   "collocations": [
+    "test for AI agent distraction",
+    "induce AI agent distraction",
+    "mitigate AI agent distraction"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "Tracebit은 취약한 AWS 환경을 평가하도록 한 AI 에이전트가 일부 실험에서 비디오게임에 주의를 빼앗길 수 있음을 보여줬다. TechCrunch도 테트리스 같은 게임이 AI 사이버공격을 방해할 수 있다는 연구를 소개했다.",
+   "references": [
+    "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-02",
+   "term": "morsel-driven parallelism",
+   "type": "term",
+   "category": "it",
+   "subcategory": "Query Execution",
+   "pos": "noun",
+   "ipa": "/ˈmɔrsəl ˌdrɪvən ˈpærəˌlɛlɪzəm/",
+   "full_form": "",
+   "meaning_ko": "작은 데이터 묶음 단위의 병렬 처리",
+   "definition_en": "A parallel execution approach in which workers dynamically process small chunks of data to balance work and improve locality.",
+   "explanation_ko": "데이터를 작은 작업 묶음으로 나누고 여러 실행 작업자에게 동적으로 배분하는 병렬 처리 방식이다. 작업량 편차를 줄이고 캐시 활용을 높이는 데 유용하다. 분석 엔진의 처리량을 개선할 때 스케줄링 비용과 데이터 지역성을 함께 검토하는 개념이다.",
+   "example_en": "Could we benchmark morsel-driven parallelism on the reporting workload before deciding how many CPU cores the new analytics service needs?",
+   "example_ko": "새 분석 서비스에 필요한 CPU 코어 수를 정하기 전에 보고서 처리 부하로 작은 데이터 묶음 단위의 병렬 처리를 벤치마크할 수 있을까요?",
+   "collocations": [
+    "implement morsel-driven parallelism",
+    "morsel-driven query execution",
+    "morsel scheduling"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "이번 주 소개된 Orson Peters의 발표는 Polars에서 CPU와 입출력 실행기를 분리하고, morsel-driven parallelism과 LIFO 작업 큐로 캐시 지역성과 처리량을 높이는 방식을 다뤘다.",
+   "references": [
+    "https://www.infoq.com/presentations/async-rust-polars/"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-03",
+   "term": "HTTP QUERY",
+   "type": "trend",
+   "category": "it",
+   "subcategory": "Web Protocols",
+   "pos": "noun",
+   "ipa": "/ˌeɪtʃ ti ti ˈpi ˈkwɪri/",
+   "full_form": "HTTP: Hypertext Transfer Protocol",
+   "meaning_ko": "본문을 담아 조회하는 HTTP 메서드",
+   "definition_en": "An HTTP method for read-only queries that carry query parameters in the request body.",
+   "explanation_ko": "조회 조건을 요청 본문에 담아 읽기 전용 질의를 표현하는 HTTP 메서드다. 복잡한 검색 조건을 전달할 때 유용하며, 에이전트용 검색 인터페이스에서도 활용될 수 있다. 도입 시 서버와 프록시 등 요청 경로 전체의 지원 여부를 확인해야 한다.",
+   "example_en": "Please confirm whether our gateway supports HTTP QUERY before we expose the document search endpoint to your procurement agent next month.",
+   "example_ko": "다음 달 귀사의 구매 에이전트에 문서 검색 엔드포인트를 공개하기 전에 우리 게이트웨이가 HTTP QUERY를 지원하는지 확인해 주세요.",
+   "collocations": [
+    "support HTTP QUERY",
+    "HTTP QUERY request",
+    "HTTP QUERY method"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "Cloudflare가 발표한 Search for Agents는 사이트 자체 도메인의 검색 엔드포인트에서 마크다운 구절을 반환하며 새로운 HTTP QUERY 메서드를 지원한다.",
+   "references": [
+    "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-04",
+   "term": "design by contract",
+   "type": "term",
+   "category": "it",
+   "subcategory": "Programming Languages",
+   "pos": "noun",
+   "ipa": "/dɪˈzaɪn baɪ ˈkɑntrækt/",
+   "full_form": "",
+   "meaning_ko": "사전·사후 조건을 명시하는 계약 기반 설계",
+   "definition_en": "A software design approach that specifies the conditions callers must satisfy and the guarantees a component provides.",
+   "explanation_ko": "함수나 모듈의 사전 조건과 사후 조건 등을 명시해 호출자와 구현의 책임을 분명히 하는 설계 방식이다. C++26의 Contracts 논쟁으로 코드 수준의 계약을 어떻게 표현하고 검사할지 다시 주목받고 있다. 인터페이스의 잘못된 사용을 발견하고 유지보수 시 가정을 공유하는 데 도움이 된다.",
+   "example_en": "We should use design by contract for the calculation library so integration partners can clearly understand valid inputs and expected outputs.",
+   "example_ko": "연동 파트너가 유효한 입력과 기대 출력을 명확히 이해할 수 있도록 계산 라이브러리에 계약 기반 설계를 적용해야 합니다.",
+   "collocations": [
+    "apply design by contract",
+    "design by contract principles",
+    "contract preconditions",
+    "contract postconditions"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "C++26 초안은 국가별 표결에서 부결돼 재검토에 들어갔다가 다시 확정됐으며, 기사에 따르면 반대 의견은 주로 Contracts 기능에 집중됐다.",
+   "references": [
+    "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-05",
+   "term": "developer-integrator",
+   "type": "trend",
+   "category": "construction",
+   "subcategory": "Nuclear Project Delivery",
+   "pos": "noun",
+   "ipa": "/dɪˈvɛləpər ˈɪntəˌɡreɪtər/",
+   "full_form": "",
+   "meaning_ko": "개발과 사업 통합을 맡는 사업 주체",
+   "definition_en": "A project entity that combines development responsibilities with coordination of technology, financing, and delivery partners.",
+   "explanation_ko": "사업 개발과 함께 기술, 자금 조달, 수행 조직을 통합 조정하는 주체를 뜻한다. 원전처럼 참여자가 많고 투자 기간이 긴 사업에서는 이 역할의 책임 범위가 사업비와 일정 관리에 중요하다. 발주 협의에서는 기술 공급자 및 시공사와의 위험 분담을 구체화해야 한다.",
+   "example_en": "Could the developer-integrator explain how financing, reactor procurement, and construction risks will be allocated before we finalize the project delivery agreement?",
+   "example_ko": "사업 수행 계약을 확정하기 전에 개발·통합 사업 주체가 자금 조달, 원자로 구매, 시공 위험을 어떻게 배분할지 설명해 주실 수 있을까요?",
+   "collocations": [
+    "developer-integrator role",
+    "nuclear developer-integrator",
+    "developer-integrator responsibilities"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "뉴욕 원전 사업을 추진하는 개발사들은 검증된 설계, 민간 자본과 developer-integrator의 역할을 일정 준수 및 비용 초과 위험 완화 방안으로 제시했다. 별도 기고는 원전 사업비가 초과되면 규제 대상 전력회사가 큰 손실을 볼 수 있는 위험 구조를 지적했다.",
+   "references": [
+    "https://www.utilitydive.com/news/nuclear-developers-vying-to-build-in-new-york-outline-risk-mitigation-strat/876946/",
+    "https://www.utilitydive.com/news/ap1000-ready-no-one-wants-to-go-first-after-vogtle/875502/"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-06",
+   "term": "rare-earth processing",
+   "type": "trend",
+   "category": "plant",
+   "subcategory": "Critical Minerals",
+   "pos": "noun",
+   "ipa": "/ˌrɛr ˈɜrθ ˈprɑsɛsɪŋ/",
+   "full_form": "",
+   "meaning_ko": "희토류 분리·정제 공정",
+   "definition_en": "The treatment of rare-earth-bearing materials to separate and refine rare-earth elements into usable products.",
+   "explanation_ko": "희토류가 포함된 원료에서 필요한 원소를 분리하고 정제해 산업용 제품으로 만드는 공정이다. 자원 확보를 실제 소재 공급으로 연결하려면 처리 설비와 공정 기술이 필요하다. 관련 플랜트에서는 회수율뿐 아니라 시약 사용량과 폐수 처리 부담도 설계의 핵심이다.",
+   "example_en": "For the rare-earth processing plant, we need comparable recovery data and wastewater estimates before selecting a technology partner for detailed engineering.",
+   "example_ko": "희토류 처리 플랜트의 상세설계 기술 파트너를 선정하기 전에 비교 가능한 회수율 자료와 폐수 발생량 추정치가 필요합니다.",
+   "collocations": [
+    "rare-earth processing plant",
+    "rare-earth processing capacity",
+    "rare-earth processing technology"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "Técnicas Reunidas와 Osmond Resources는 스페인 하엔주 엘 콘다도 지역에서 추진하는 희토류 산업 처리 사업의 첫 단계를 완료했다고 발표했다.",
+   "references": [
+    "https://www.chemengonline.com/tecnicas-reunidas-and-osmond-complete-first-phase-of-spanish-rare-earth-processing-project/"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-07",
+   "term": "grid utilization data",
+   "type": "trend",
+   "category": "plant",
+   "subcategory": "Power Infrastructure",
+   "pos": "noun",
+   "ipa": "/ˈɡrɪd ˌjutələˈzeɪʃən ˈdeɪtə/",
+   "full_form": "",
+   "meaning_ko": "전력망 이용 현황 데이터",
+   "definition_en": "Information showing how extensively electricity network assets are used relative to their available capacity.",
+   "explanation_ko": "송배전 설비의 가용 용량에 비해 실제로 얼마나 이용되는지 보여주는 데이터다. 전력망 증설이나 대규모 수요 시설의 입지를 검토할 때 기존 설비 활용 가능성을 판단하는 근거가 된다. 데이터 공개는 투자 의사결정의 투명성을 높이지만 측정 범위와 시간 해상도를 함께 확인해야 한다.",
+   "example_en": "Can the utility share grid utilization data for this district so we can assess connection options before committing to the site?",
+   "example_ko": "부지를 확정하기 전에 계통 접속 방안을 평가할 수 있도록 전력회사가 이 지역의 전력망 이용 현황 데이터를 제공할 수 있을까요?",
+   "collocations": [
+    "publish grid utilization data",
+    "analyze grid utilization data",
+    "detailed grid utilization data"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "버지니아주는 상세한 전력망 이용 현황 데이터를 요구하는 첫 주가 됐다. 기사는 데이터 공개가 전력회사의 의사결정과 외부 검증에 미칠 영향을 다뤘다.",
+   "references": [
+    "https://www.utilitydive.com/news/the-most-detailed-utility-data-ever-made-public-could-change-everything/876834/"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-08",
+   "term": "bio-LNG",
+   "type": "trend",
+   "category": "shipbuilding",
+   "subcategory": "Marine Fuels",
+   "pos": "noun",
+   "ipa": "/ˌbaɪoʊ ˌɛl ɛn ˈdʒi/",
+   "full_form": "Bio-liquefied natural gas",
+   "meaning_ko": "바이오메탄을 액화한 선박용 대체 연료",
+   "definition_en": "Liquefied biomethane produced from biological feedstocks and usable as an alternative to fossil LNG.",
+   "explanation_ko": "유기성 원료에서 얻은 바이오메탄을 정제하고 액화한 연료다. 기존 LNG 연료 체계와의 호환성을 활용할 수 있어 선박 연료 전환의 선택지가 된다. 실제 온실가스 감축 효과는 원료, 생산 공정과 메탄 누출 등을 포함한 전 과정 기준으로 평가해야 한다.",
+   "example_en": "Before including bio-LNG in the vessel operating plan, we need confirmed bunkering availability, fuel specifications, and lifecycle emissions documentation from suppliers.",
+   "example_ko": "선박 운항 계획에 바이오 LNG를 반영하기 전에 공급사로부터 벙커링 가능 여부, 연료 규격, 전 과정 배출량 자료를 확인해야 합니다.",
+   "collocations": [
+    "bio-LNG bunkering",
+    "bio-LNG supply network",
+    "certified bio-LNG",
+    "bio-LNG production"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "MOL과 Osaka Gas는 일본 내 선박용 bio-LNG 공급망 구축을 위한 공동 연구에 착수한다고 밝혔다.",
+   "references": [
+    "https://lngprime.com/asia/japans-mol-osaka-gas-in-bio-lng-bunkering-move/201362/"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-09",
+   "term": "dual wind propulsion",
+   "type": "trend",
+   "category": "shipbuilding",
+   "subcategory": "Propulsion Integration",
+   "pos": "noun",
+   "ipa": "/ˈduəl ˈwɪnd prəˈpʌlʃən/",
+   "full_form": "",
+   "meaning_ko": "서로 다른 두 풍력 추진 기술의 결합",
+   "definition_en": "The use of two different wind-assisted propulsion technologies together on a single vessel.",
+   "explanation_ko": "한 선박에 서로 다른 두 종류의 풍력 보조 추진 기술을 함께 적용하는 구성이다. 개별 돛의 성능뿐 아니라 두 장치의 공기역학적 간섭과 통합 운용을 검토해야 한다. 실제 선박 인도 사례가 등장하면서 갑판 배치와 운항 조건별 효과를 논의할 구체적인 기반이 생겼다.",
+   "example_en": "For dual wind propulsion, we should evaluate interactions between the hard sail and rotor sails before approving the final deck arrangement.",
+   "example_ko": "두 풍력 추진 기술을 결합하려면 최종 갑판 배치를 승인하기 전에 경질 돛과 로터 세일 사이의 상호작용을 평가해야 합니다.",
+   "collocations": [
+    "dual wind propulsion system",
+    "integrate dual wind propulsion",
+    "dual wind propulsion performance"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "MOL은 경질 돛과 로터 세일을 함께 탑재한 벌크선 Harmony Winds를 인도받았다. Anemoi도 이 선박에 로터 세일 두 기의 설치를 완료했으며 서로 다른 풍력 보조 추진 기술을 결합한 최초 사례라고 밝혔다.",
+   "references": [
+    "https://gcaptain.com/mol-takes-delivery-of-first-bulker-combining-hard-sail-and-rotor-sails/",
+    "https://www.marinelink.com/news/anemoi-mol-achieve-maritime-first-dual-544986"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-10",
+   "term": "dancing bearware",
+   "type": "trend",
+   "category": "product",
+   "subcategory": "Product Value",
+   "pos": "noun",
+   "ipa": "/ˈdænsɪŋ ˈbɛrˌwɛr/",
+   "full_form": "",
+   "meaning_ko": "작동 자체는 놀랍지만 사용성은 낮은 소프트웨어",
+   "definition_en": "Software admired for performing a remarkable task despite providing a poor or awkward user experience.",
+   "explanation_ko": "곰이 춤을 잘 추지 못해도 춤춘다는 사실 자체에 감탄하듯, 기능 구현의 놀라움이 낮은 사용성을 가리는 소프트웨어를 뜻한다. AI 시연에서는 기술적 신기함과 실제 업무 가치를 구분할 때 유용한 표현이다. 제품팀은 시연 반응뿐 아니라 사용자가 과업을 끝내는 과정과 반복 사용 가치를 확인해야 한다.",
+   "example_en": "The demo is impressive, but we should test the complete customer workflow to make sure we are not shipping dancing bearware.",
+   "example_ko": "시연은 인상적이지만, 실제로는 쓰기 불편한 제품을 출시하지 않도록 고객의 전체 작업 흐름을 검증해야 합니다.",
+   "collocations": [
+    "avoid dancing bearware",
+    "ship dancing bearware",
+    "the dancing bearware trap"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "이번 주 Lenny’s Newsletter의 Jeff Patton 대담은 AI가 바꾸지 않는 것들을 주제로 사용자 스토리 템플릿과 dancing bearware 등을 다뤘다.",
+   "references": [
+    "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+   ]
+  },
+  {
+   "id": "weekly-2026W51-11",
+   "term": "seabed sulfide deposit",
+   "type": "term",
+   "category": "shipbuilding",
+   "subcategory": "Offshore Mineral Resources",
+   "pos": "noun",
+   "ipa": "/ˈsiˌbɛd ˈsʌlfaɪd dɪˈpɑzɪt/",
+   "full_form": "",
+   "meaning_ko": "해저 황화물 광상",
+   "definition_en": "An accumulation of metal-bearing sulfide minerals on or beneath the seafloor, commonly associated with hydrothermal activity.",
+   "explanation_ko": "해저 또는 해저 지층에 금속을 포함한 황화광물이 모여 형성된 광상이다. 구리 등 금속 자원의 잠재적 공급원으로 평가되며 해양 조사와 해저 작업 기술에 관련된다. 추정 자원량이 곧 채굴 가능한 매장량을 뜻하지는 않으므로 개발성, 환경 영향과 인허가를 별도로 검토해야 한다.",
+   "example_en": "Before proposing equipment for the seabed sulfide deposit, we need clearer resource estimates, environmental baseline data, and confirmation of the permitting pathway.",
+   "example_ko": "해저 황화물 광상용 장비를 제안하기 전에 더 명확한 자원량 추정치, 환경 기초 자료와 인허가 절차 확인이 필요합니다.",
+   "collocations": [
+    "map seabed sulfide deposits",
+    "seabed sulfide deposit assessment",
+    "explore seabed sulfide deposits"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "why_this_week_ko": "노르웨이의 새 정부 평가에 따르면 대륙붕 해저 황화물 광상에 약 1억 4,150만 톤의 구리가 존재할 가능성이 있다. 기사는 자원 평가와 함께 채굴을 둘러싼 미해결 문제를 다뤘다.",
+   "references": [
+    "https://gcaptain.com/norway-maps-huge-seabed-copper-resources-but-mining-questions-remain/"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,13 @@
 {
  "weeks": [
   {
+   "week": "2026-W51",
+   "published_at": "2026-12-14",
+   "count": 11,
+   "path": "weekly/2026-W51.json",
+   "headline_ko": "AI 에이전트의 허점과 해양·전력 인프라 전환"
+  },
+  {
    "week": "2026-W50",
    "published_at": "2026-12-13",
    "count": 12,
@@ -8,5 +15,5 @@
    "headline_ko": "AI 실행 기반 재설계와 산업 자원 순환"
   }
  ],
- "updated_at": "2026-12-13T12:47:33+00:00"
+ "updated_at": "2026-12-13T21:02:02+00:00"
 }
