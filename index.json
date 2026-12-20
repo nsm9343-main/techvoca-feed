@@ -1,6 +1,13 @@
 {
  "weeks": [
   {
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "count": 12,
+   "path": "weekly/2026-W52.json",
+   "headline_ko": "AI 운영 통제와 산업 인프라 재편"
+  },
+  {
    "week": "2026-W51",
    "published_at": "2026-12-14",
    "count": 11,
@@ -15,5 +22,5 @@
    "headline_ko": "AI 실행 기반 재설계와 산업 자원 순환"
   }
  ],
- "updated_at": "2026-12-13T21:02:02+00:00"
+ "updated_at": "2026-12-20T21:02:03+00:00"
 }

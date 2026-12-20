@@ -1,0 +1,371 @@
+{
+ "week": "2026-W52",
+ "published_at": "2026-12-21",
+ "headline_ko": "AI 운영 통제와 산업 인프라 재편",
+ "summary_ko": "AI 분야에서는 추론 비용 최적화와 에이전트 권한 관리, 코드 생산 이후의 검토 병목이 부각됐다. 건설 계약 재설정과 해상 전쟁 위험 보험료 상승이 사업 관리의 쟁점으로 떠올랐고, 플랜트에서는 공동 전해 실증과 LNG 시운전 준비가 보도됐다.",
+ "items": [
+  {
+   "id": "weekly-2026W52-01",
+   "term": "adaptive reasoning",
+   "type": "trend",
+   "category": "ai",
+   "subcategory": "Inference Optimization",
+   "pos": "noun",
+   "ipa": "/əˈdæptɪv ˈrizənɪŋ/",
+   "full_form": "",
+   "meaning_ko": "적응형 추론",
+   "definition_en": "An approach that adjusts reasoning effort to the needs of each task or interaction.",
+   "explanation_ko": "적응형 추론은 작업의 난도나 진행 상황에 따라 모델이 사용하는 추론 노력을 조절하는 방식이다. 코딩 에이전트처럼 여러 단계로 진행되는 업무에서는 단계별로 자원을 배분해 비용과 응답 품질을 함께 관리하는 데 도움이 된다.",
+   "example_en": "Could we use adaptive reasoning for the coding agent so routine edits consume less compute than complex debugging tasks?",
+   "example_ko": "단순 수정 작업이 복잡한 디버깅보다 연산 자원을 덜 쓰도록 코딩 에이전트에 적응형 추론을 적용할 수 있을까요?",
+   "collocations": [
+    "adaptive reasoning effort",
+    "adaptive reasoning strategy",
+    "enable adaptive reasoning"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "GitHub는 Copilot Fusion이 턴별 적응형 추론 노력, 다중 모델 오케스트레이션, 지능형 라우팅과 프롬프트 캐시 최적화를 결합해 코딩 에이전트의 성능과 비용을 개선한다고 설명했다.",
+   "references": [
+    "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-02",
+   "term": "task-scoped authorization",
+   "type": "trend",
+   "category": "it",
+   "subcategory": "Agent Security",
+   "pos": "noun",
+   "ipa": "/ˈtæsk skoʊpt ˌɔθərəˈzeɪʃən/",
+   "full_form": "",
+   "meaning_ko": "작업 범위로 제한된 권한 부여",
+   "definition_en": "Authorization that limits an agent’s permissions to the actions and resources required for a particular task.",
+   "explanation_ko": "작업 범위로 제한된 권한 부여는 에이전트가 특정 업무에 필요한 동작과 자원에만 접근하게 하는 방식이다. 에이전트가 다른 에이전트나 서비스에 일을 위임할 때 권한 범위를 좁히고 철회 여부를 확인하면 운영 통제에 도움이 된다.",
+   "example_en": "We need task-scoped authorization before the procurement agent can update supplier records or delegate any approval steps to another service.",
+   "example_ko": "조달 에이전트가 공급업체 기록을 수정하거나 승인 단계를 다른 서비스에 위임하기 전에 작업 범위로 제한된 권한 부여가 필요합니다.",
+   "collocations": [
+    "enforce task-scoped authorization",
+    "task-scoped authorization policy",
+    "task-scoped authorization controls"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "QCon AI New York 기조연설에서는 위임할수록 범위가 좁아지는 작업별 권한, 서비스가 실제로 확인하는 권한 철회, 증거를 기반으로 권한을 얻는 검증 루프가 다뤄졌다.",
+   "references": [
+    "https://www.infoq.com/news/2026/12/agent-identity-authorization/"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-03",
+   "term": "reverse acquihire",
+   "type": "trend",
+   "category": "ai",
+   "subcategory": "Industry Structure",
+   "pos": "noun",
+   "ipa": "/rɪˈvɝs ˈækwiˌhaɪr/",
+   "full_form": "",
+   "meaning_ko": "인재·기술을 확보하는 우회 인수",
+   "definition_en": "A deal that transfers a startup’s talent and technology to another company without a conventional acquisition of the whole startup.",
+   "explanation_ko": "우회 인수는 회사 전체를 전통적인 방식으로 인수하는 대신 핵심 인력과 기술을 확보하는 거래 구조다. AI 업계에서 이런 거래가 확산되면 기술 제휴와 인재 영입도 경쟁 심사 관점에서 검토할 필요가 커진다.",
+   "example_en": "Before we structure this partnership as a reverse acquihire, our legal team should review the talent transfer and technology licensing terms.",
+   "example_ko": "이번 제휴를 우회 인수 방식으로 구성하기 전에 법무팀이 인력 이전과 기술 라이선스 조건을 검토해야 합니다.",
+   "collocations": [
+    "structure a reverse acquihire",
+    "reverse acquihire deal",
+    "reverse acquihire scrutiny"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "FTC와 DOJ는 인재와 기술을 함께 확보하는 reverse acquihire 거래도 신고와 반독점 심사 대상이 되어야 한다는 정책 성명을 발표했다.",
+   "references": [
+    "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-04",
+   "term": "read-after-write consistency",
+   "type": "term",
+   "category": "it",
+   "subcategory": "Database Architecture",
+   "pos": "noun",
+   "ipa": "/ˈrid ˈæftɚ ˈraɪt kənˈsɪstənsi/",
+   "full_form": "",
+   "meaning_ko": "쓰기 후 읽기 일관성",
+   "definition_en": "A consistency guarantee that a client’s reads reflect its previously completed writes.",
+   "explanation_ko": "쓰기 후 읽기 일관성은 클라이언트가 데이터를 수정한 뒤 다시 조회할 때 자신의 수정 내용을 볼 수 있도록 보장하는 성질이다. 운영 중인 데이터베이스를 이전할 때 이 성질을 유지하면 결제나 고객 정보 화면에서 과거 값이 보이는 문제를 줄일 수 있다.",
+   "example_en": "Can you confirm that read-after-write consistency will hold when we move customer billing traffic between the old and new databases?",
+   "example_ko": "고객 청구 트래픽을 기존 데이터베이스에서 새 데이터베이스로 옮기는 동안에도 쓰기 후 읽기 일관성이 유지되는지 확인해 주시겠어요?",
+   "collocations": [
+    "preserve read-after-write consistency",
+    "guarantee read-after-write consistency",
+    "read-after-write consistency requirements"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "LinkedIn은 금융 시스템을 Oracle에서 MySQL로 무중단 이전하면서 쓰기 후 읽기 일관성을 유지하기 위한 엔터티별 라우팅 방식 Database Pin을 소개했다.",
+   "references": [
+    "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-05",
+   "term": "software factory",
+   "type": "trend",
+   "category": "it",
+   "subcategory": "Engineering Operations",
+   "pos": "noun",
+   "ipa": "/ˈsɔftˌwɛr ˈfæktəri/",
+   "full_form": "",
+   "meaning_ko": "소프트웨어 생산 체계",
+   "definition_en": "An organized system of tools, processes, and automation for repeatedly producing and validating software.",
+   "explanation_ko": "소프트웨어 생산 체계는 개발 도구, 작업 절차와 자동화를 연결해 소프트웨어를 반복적으로 만들고 검증하는 운영 방식이다. AI가 코드 생산 속도를 높이면 요구사항 정리와 검토, 테스트의 처리 능력이 전체 납기를 좌우할 수 있다.",
+   "example_en": "Our software factory needs stronger review capacity because generating more code will not help if acceptance testing remains the bottleneck.",
+   "example_ko": "코드를 더 많이 생성해도 인수 테스트가 병목으로 남으면 도움이 되지 않으므로 소프트웨어 생산 체계의 검토 역량을 강화해야 합니다.",
+   "collocations": [
+    "build a software factory",
+    "software factory workflow",
+    "software factory automation"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "QCon AI New York에서 OpenAI는 소프트웨어 생산 체계의 병목이 코드 작성에서 요구사항, 검토, 소스 관리와 테스트로 이동했다고 설명했다. GitLab도 보안·품질·납품 거버넌스를 유지하며 개발 생애주기에 에이전트를 도입하는 방식을 시연했다.",
+   "references": [
+    "https://www.infoq.com/news/2026/12/openai-software-factory/",
+    "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-06",
+   "term": "contract reset",
+   "type": "trend",
+   "category": "construction",
+   "subcategory": "Contracts & Delivery",
+   "pos": "noun",
+   "ipa": "/ˈkɑntrækt ˈriˌsɛt/",
+   "full_form": "",
+   "meaning_ko": "계약 조건 재설정",
+   "definition_en": "A substantial renegotiation of an existing contract’s commercial or delivery terms to reflect changed project conditions.",
+   "explanation_ko": "계약 조건 재설정은 사업 여건의 변화를 반영해 기존 계약의 가격, 일정 또는 책임 배분을 크게 다시 협의하는 것이다. 대형 인프라 사업에서는 절감 효과의 근거와 성과 책임을 함께 명확히 해야 후속 분쟁과 비용 증가를 관리할 수 있다.",
+   "example_en": "For the contract reset, we need a transparent cost baseline and clear performance obligations before agreeing to the revised delivery schedule.",
+   "example_ko": "계약 조건을 재설정할 때 수정된 납품 일정에 합의하기 전에 투명한 원가 기준과 명확한 성과 의무가 필요합니다.",
+   "collocations": [
+    "negotiate a contract reset",
+    "contract reset agreement",
+    "contract reset terms"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "HS2는 세 번째 주요 토목 계약의 조건 재설정을 마쳤다. 별도 기사에서는 의회 측이 HS2의 20억 파운드 계약 절감 계획에 의문을 제기하며 수정 계약 내역과 부진한 성과에 보상하지 않도록 하는 장치를 요구했다.",
+   "references": [
+    "https://www.constructionenquirer.com/2026/12/17/hs2-seals-third-major-civils-contract-reset/",
+    "https://www.constructionenquirer.com/2026/12/18/mps-cast-doubt-on-hs2s-2bn-contract-savings-plan/"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-07",
+   "term": "co-electrolysis",
+   "type": "trend",
+   "category": "plant",
+   "subcategory": "Industrial Decarbonization",
+   "pos": "noun",
+   "ipa": "/ˌkoʊ ɪˌlɛkˈtrɑləsɪs/",
+   "full_form": "",
+   "meaning_ko": "공동 전해",
+   "definition_en": "The simultaneous electrolysis of steam and carbon dioxide to produce hydrogen and carbon monoxide.",
+   "explanation_ko": "공동 전해는 수증기와 이산화탄소를 함께 전기분해해 수소와 일산화탄소를 생산하는 기술이다. 철강 공정의 이산화탄소를 다시 원료로 활용하는 경로가 될 수 있어 전력 수요와 기존 공정의 연결 조건을 함께 검토해야 한다.",
+   "example_en": "Please assess whether co-electrolysis could reuse carbon dioxide from our reduction process without exceeding the electrical capacity available at the plant.",
+   "example_ko": "공동 전해로 우리 환원 공정의 이산화탄소를 재사용하면서도 공장에 확보된 전력 용량을 넘지 않을 수 있는지 평가해 주세요.",
+   "collocations": [
+    "co-electrolysis system",
+    "integrate co-electrolysis",
+    "co-electrolysis demonstration"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "Salzgitter와 Fraunhofer IKTS는 BeWiSer 프로젝트에서 공동 전해와 직접 환원 공정을 물리적으로 연결해 직접 환원에서 발생한 이산화탄소를 재사용하는 실증에 성공했다고 밝혔다.",
+   "references": [
+    "https://www.chemengonline.com/first-steel-mill-demonstration-coupling-co-electrolysis-with-direct-reduction-to-reuse-co2/"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-08",
+   "term": "consolidated grid planning",
+   "type": "trend",
+   "category": "plant",
+   "subcategory": "Power Infrastructure",
+   "pos": "noun",
+   "ipa": "/kənˈsɑləˌdeɪtɪd ɡrɪd ˈplænɪŋ/",
+   "full_form": "",
+   "meaning_ko": "통합 전력망 계획",
+   "definition_en": "Coordinated planning that brings related grid needs and infrastructure decisions into a unified process.",
+   "explanation_ko": "통합 전력망 계획은 서로 연결된 전력망 수요와 설비 투자 결정을 하나의 조정된 과정에서 검토하는 방식이다. 대규모 신규 부하와 발전 설비를 연결할 때 개별 사업의 일정뿐 아니라 공통 송전 제약과 증설 순서를 함께 파악하는 데 중요하다.",
+   "example_en": "We should align the data center expansion with consolidated grid planning before committing to equipment orders and a firm energization date.",
+   "example_ko": "장비 발주와 확정 수전 일정을 약속하기 전에 데이터센터 증설을 통합 전력망 계획과 맞춰야 합니다.",
+   "collocations": [
+    "consolidated grid planning requirements",
+    "consolidated grid planning process",
+    "support consolidated grid planning"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "Utility Dive에 실린 기고는 인허가 개혁법의 통합 전력망 계획 요건이 계통 연결 시간을 단축할 수 있다고 설명했다.",
+   "references": [
+    "https://www.utilitydive.com/news/new-power-plants-wait-years-to-connect-to-the-grid-one-overlooked-provisio/875834/"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-09",
+   "term": "war risk insurance",
+   "type": "trend",
+   "category": "shipbuilding",
+   "subcategory": "Maritime Risk",
+   "pos": "noun",
+   "ipa": "/ˈwɔr rɪsk ɪnˌʃʊrəns/",
+   "full_form": "",
+   "meaning_ko": "전쟁 위험 보험",
+   "definition_en": "Insurance covering specified losses arising from war and related hostile acts that ordinary marine policies may exclude.",
+   "explanation_ko": "전쟁 위험 보험은 일반 해상보험에서 제외될 수 있는 전쟁이나 적대 행위로 인한 특정 손해를 담보한다. 항로의 공격 위험이 높아지면 추가 보험료와 담보 조건이 운송 견적 및 운항 판단에 영향을 줄 수 있다.",
+   "example_en": "Please obtain an updated war risk insurance quote before we confirm the tanker route and finalize the freight budget with our client.",
+   "example_ko": "탱커 항로를 확정하고 고객과 운임 예산을 마무리하기 전에 전쟁 위험 보험의 갱신 견적을 받아 주세요.",
+   "collocations": [
+    "war risk insurance premium",
+    "war risk insurance coverage",
+    "obtain war risk insurance"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "이란의 선박 공격이 확대되면서 페르시아만 원유 운송 탱커의 보험 비용이 이미 높은 수준에서 더 상승했다. 별도 보도는 걸프 지역 상선 공격이 전쟁 발발 이후 가장 격렬한 수준에 이르렀다고 전했다.",
+   "references": [
+    "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
+    "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-10",
+   "term": "ocean energy construction vessel",
+   "type": "trend",
+   "category": "shipbuilding",
+   "subcategory": "Offshore Construction",
+   "pos": "noun",
+   "ipa": "/ˈoʊʃən ˈɛnɚdʒi kənˈstrʌkʃən ˈvɛsəl/",
+   "full_form": "",
+   "meaning_ko": "해양 에너지 건설 작업선",
+   "definition_en": "A specialized vessel that supports construction and installation work for offshore energy projects.",
+   "explanation_ko": "해양 에너지 건설 작업선은 해상 에너지 설비의 시공과 설치 작업을 지원하는 특수 선박이다. 프로젝트에 적합한 선박을 선정하려면 작업 장비뿐 아니라 추진 방식, 작업 해역과 인도 일정을 함께 검토해야 한다.",
+   "example_en": "Could you confirm whether the ocean energy construction vessel has sufficient deck capacity and positioning capability for our offshore installation campaign?",
+   "example_ko": "해당 해양 에너지 건설 작업선이 이번 해상 설치 작업에 필요한 갑판 적재 능력과 위치 유지 성능을 갖췄는지 확인해 주시겠어요?",
+   "collocations": [
+    "hybrid ocean energy construction vessel",
+    "ocean energy construction vessel delivery",
+    "charter an ocean energy construction vessel"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "VARD는 Island Offshore를 위해 건조 중인 하이브리드 해양 에너지 건설 작업선 Island Evolution의 명명식을 열었으며 인도는 2027년 1월로 예정돼 있다.",
+   "references": [
+    "https://www.marinelink.com/news/island-offshores-hybrid-subsea-545209"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-11",
+   "term": "AI-generated sprawl",
+   "type": "trend",
+   "category": "product",
+   "subcategory": "Product Governance",
+   "pos": "noun",
+   "ipa": "/ˌeɪ ˈaɪ ˈdʒɛnəˌreɪtɪd sprɔl/",
+   "full_form": "",
+   "meaning_ko": "AI 생성물의 무분별한 확산",
+   "definition_en": "The uncontrolled proliferation of AI-generated content, tools, or other artifacts that become difficult to manage.",
+   "explanation_ko": "AI 생성물의 무분별한 확산은 문서, 코드나 내부 도구가 빠르게 늘어나 소유권과 품질을 관리하기 어려워지는 현상이다. 생성 비용이 낮아질수록 제품팀은 무엇을 유지하고 통합하거나 폐기할지 판단하는 기준을 마련할 필요가 있다.",
+   "example_en": "To control AI-generated sprawl, every internal tool should have an owner, a documented purpose, and a review date before wider rollout.",
+   "example_ko": "AI 생성물의 무분별한 확산을 관리하려면 모든 내부 도구에 담당자, 문서화된 목적과 검토 일정을 지정한 뒤 사용 범위를 넓혀야 합니다.",
+   "collocations": [
+    "control AI-generated sprawl",
+    "manage AI-generated sprawl",
+    "reduce AI-generated sprawl"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "Lenny’s Newsletter의 이번 주 Community Wisdom은 AI 생성물의 확산을 관리하는 문제와 현업이 만든 도구의 허용 범위를 주제로 다뤘다.",
+   "references": [
+    "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated"
+   ]
+  },
+  {
+   "id": "weekly-2026W52-12",
+   "term": "cooldown cargo",
+   "type": "term",
+   "category": "plant",
+   "subcategory": "LNG Commissioning",
+   "pos": "noun",
+   "ipa": "/ˈkulˌdaʊn ˈkɑrɡoʊ/",
+   "full_form": "",
+   "meaning_ko": "LNG 설비 냉각용 화물",
+   "definition_en": "An LNG cargo received to cool equipment and storage systems to cryogenic operating temperatures during commissioning.",
+   "explanation_ko": "냉각용 화물은 LNG 설비의 시운전 과정에서 탱크와 배관 등을 극저온 운전 상태로 낮추기 위해 반입하는 LNG다. 상업 운전에 앞서 필요한 물량과 반입 승인, 냉각 절차를 조율해야 전체 시운전 일정을 관리할 수 있다.",
+   "example_en": "We need approval for the cooldown cargo before scheduling terminal commissioning, so please confirm the import requirements with the regulatory team.",
+   "example_ko": "터미널 시운전 일정을 잡기 전에 냉각용 화물에 대한 승인이 필요하므로 규제 담당팀과 반입 요건을 확인해 주세요.",
+   "collocations": [
+    "receive a cooldown cargo",
+    "cooldown cargo approval",
+    "schedule a cooldown cargo"
+   ],
+   "related": [],
+   "level": "C1",
+   "context": "meeting",
+   "source": "weekly",
+   "week": "2026-W52",
+   "published_at": "2026-12-21",
+   "why_this_week_ko": "NextDecade는 Rio Grande LNG 터미널의 시운전 과정에서 냉각용 화물을 반입하고 LNG를 재수출하기 위해 미국 에너지부의 승인을 요청하고 있다.",
+   "references": [
+    "https://lngprime.com/americas/nextdecades-rio-grande-lng-seeks-approval-for-cooldown-cargoes/201799/"
+   ]
+  }
+ ]
+}
